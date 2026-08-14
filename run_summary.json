@@ -1,0 +1,13 @@
+{
+  "mismatches_analyzed": 4,
+  "cause_counts": {
+    "stale_cached_location": 1,
+    "coordinate_precision_loss": 1,
+    "polygon_containment_bug": 1,
+    "no_mismatch_reproduced": 1
+  },
+  "stale_case": "stale_cached_location",
+  "precision_case": "coordinate_precision_loss",
+  "polygon_case": "polygon_containment_bug",
+  "tests_passed": 4
+}

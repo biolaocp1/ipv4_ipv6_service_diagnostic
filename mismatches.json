@@ -1,0 +1,54 @@
+[
+  {
+    "mismatch_id": "stale-001",
+    "geofence_id": "city-square",
+    "reported_inside": true,
+    "event_ts": 1000,
+    "raw_lat": 1.2,
+    "raw_lon": 0.5,
+    "cached_lat": 0.5,
+    "cached_lon": 0.5,
+    "cached_ts": 800,
+    "app_precision_decimals": 6,
+    "app_polygon_mode": "correct"
+  },
+  {
+    "mismatch_id": "precision-001",
+    "geofence_id": "city-square",
+    "reported_inside": true,
+    "event_ts": 2000,
+    "raw_lat": 0.5,
+    "raw_lon": 1.0004,
+    "cached_lat": 0.5,
+    "cached_lon": 1.0004,
+    "cached_ts": 1995,
+    "app_precision_decimals": 3,
+    "app_polygon_mode": "correct"
+  },
+  {
+    "mismatch_id": "polygon-001",
+    "geofence_id": "concave-zone",
+    "reported_inside": true,
+    "event_ts": 3000,
+    "raw_lat": 1.5,
+    "raw_lon": 1.5,
+    "cached_lat": 1.5,
+    "cached_lon": 1.5,
+    "cached_ts": 2995,
+    "app_precision_decimals": 6,
+    "app_polygon_mode": "bbox_bug"
+  },
+  {
+    "mismatch_id": "healthy-001",
+    "geofence_id": "city-square",
+    "reported_inside": true,
+    "event_ts": 4000,
+    "raw_lat": 0.4,
+    "raw_lon": 0.4,
+    "cached_lat": 0.4,
+    "cached_lon": 0.4,
+    "cached_ts": 3998,
+    "app_precision_decimals": 6,
+    "app_polygon_mode": "correct"
+  }
+]
